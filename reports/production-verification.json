@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-08-07T18:17:05.411Z",
+  "failed": null,
+  "results": [
+    {
+      "name": "typecheck",
+      "code": 0
+    },
+    {
+      "name": "lint",
+      "code": 0
+    },
+    {
+      "name": "build",
+      "code": 0
+    }
+  ]
+}

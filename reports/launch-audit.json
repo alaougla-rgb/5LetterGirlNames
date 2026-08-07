@@ -1,0 +1,132 @@
+{
+  "generatedAt": "2026-08-07T18:14:12.927Z",
+  "status": "pass",
+  "summary": {
+    "total": 20,
+    "pass": 20,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "id": "metadata-coverage",
+      "title": "Metadata Coverage",
+      "severity": "pass",
+      "details": "All 28 page files include metadata strategy."
+    },
+    {
+      "id": "canonical-support",
+      "title": "Canonical URL Support",
+      "severity": "pass",
+      "details": "Root metadata includes canonical support through Metadata API."
+    },
+    {
+      "id": "structured-data",
+      "title": "Structured Data Coverage",
+      "severity": "pass",
+      "details": "Structured data patterns found in 26/28 pages."
+    },
+    {
+      "id": "robots",
+      "title": "Robots Configuration",
+      "severity": "pass",
+      "details": "Robots allows indexing and references sitemap index."
+    },
+    {
+      "id": "sitemap-index",
+      "title": "Sitemap Index",
+      "severity": "pass",
+      "details": "Sitemap index includes required segmented sitemap references."
+    },
+    {
+      "id": "sitemap-files",
+      "title": "Sitemap Route Files",
+      "severity": "pass",
+      "details": "All required sitemap files, including split names sitemap route, are present."
+    },
+    {
+      "id": "social-metadata",
+      "title": "Open Graph and Twitter",
+      "severity": "pass",
+      "details": "Open Graph and Twitter metadata are configured in root metadata."
+    },
+    {
+      "id": "image-alt",
+      "title": "Images and Alt Text",
+      "severity": "pass",
+      "details": "All detected Next Image components include alt attributes."
+    },
+    {
+      "id": "breadcrumbs",
+      "title": "Breadcrumb Coverage",
+      "severity": "pass",
+      "details": "Breadcrumb signals detected in 26/28 pages."
+    },
+    {
+      "id": "accessibility-h1",
+      "title": "Accessibility H1 Coverage",
+      "severity": "pass",
+      "details": "All page files include at least one h1."
+    },
+    {
+      "id": "mobile-images",
+      "title": "Mobile Image Responsiveness",
+      "severity": "pass",
+      "details": "All detected Image components include responsive sizes attributes."
+    },
+    {
+      "id": "cwv-primitives",
+      "title": "Core Web Vitals Primitives",
+      "severity": "pass",
+      "details": "Detected URL normalization middleware and service worker setup for production behavior."
+    },
+    {
+      "id": "security-headers",
+      "title": "Security Headers",
+      "severity": "pass",
+      "details": "All required security headers are configured in Next config."
+    },
+    {
+      "id": "search-console-verification",
+      "title": "Search Console Verification Support",
+      "severity": "pass",
+      "details": "Google and Bing verification token support detected in metadata."
+    },
+    {
+      "id": "error-pages",
+      "title": "Error and Offline Pages",
+      "severity": "pass",
+      "details": "404, 500/global error, and offline pages are present."
+    },
+    {
+      "id": "duplicate-urls",
+      "title": "Duplicate URL Check",
+      "severity": "pass",
+      "details": "No duplicate slugs detected in dataset."
+    },
+    {
+      "id": "seo-fields",
+      "title": "SEO Dataset Field Validation",
+      "severity": "pass",
+      "details": "All dataset rows include core SEO fields."
+    },
+    {
+      "id": "url-normalization",
+      "title": "URL Normalization",
+      "severity": "pass",
+      "details": "Middleware includes lowercase and trailing-slash normalization logic."
+    },
+    {
+      "id": "internal-links",
+      "title": "Internal Link Validation",
+      "severity": "pass",
+      "details": "All statically declared href links map to known routes."
+    },
+    {
+      "id": "orphan-risk",
+      "title": "Orphan Page Risk",
+      "severity": "pass",
+      "details": "Critical discovery routes and dynamic name pattern are present."
+    }
+  ]
+}

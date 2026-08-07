@@ -1,0 +1,617 @@
+{
+  "total": 40,
+  "byStartsWith": {
+    "a": [
+      "aisha",
+      "alice",
+      "amara",
+      "anika",
+      "avery"
+    ],
+    "b": [
+      "bella",
+      "brisa"
+    ],
+    "c": [
+      "celia",
+      "chloe"
+    ],
+    "d": [
+      "diana"
+    ],
+    "e": [
+      "elise",
+      "emily"
+    ],
+    "f": [
+      "fiona"
+    ],
+    "g": [
+      "gemma",
+      "grace"
+    ],
+    "h": [
+      "hazel",
+      "heidi"
+    ],
+    "i": [
+      "irene",
+      "ivory"
+    ],
+    "j": [
+      "julia"
+    ],
+    "k": [
+      "kayla"
+    ],
+    "l": [
+      "leila",
+      "lydia"
+    ],
+    "m": [
+      "megan",
+      "molly"
+    ],
+    "n": [
+      "naomi"
+    ],
+    "o": [
+      "olive"
+    ],
+    "p": [
+      "paige",
+      "piper"
+    ],
+    "q": [
+      "quinn"
+    ],
+    "r": [
+      "raven",
+      "riley"
+    ],
+    "s": [
+      "sarah",
+      "selah",
+      "sonia"
+    ],
+    "t": [
+      "tessa"
+    ],
+    "w": [
+      "wendy"
+    ],
+    "x": [
+      "xenia"
+    ],
+    "y": [
+      "yasmi"
+    ],
+    "z": [
+      "zaria"
+    ]
+  },
+  "byEndsWith": {
+    "e": [
+      "alice",
+      "chloe",
+      "elise",
+      "grace",
+      "irene",
+      "olive",
+      "paige"
+    ],
+    "y": [
+      "avery",
+      "emily",
+      "ivory",
+      "molly",
+      "riley",
+      "wendy"
+    ],
+    "a": [
+      "aisha",
+      "amara",
+      "anika",
+      "bella",
+      "brisa",
+      "celia",
+      "diana",
+      "fiona",
+      "gemma",
+      "julia",
+      "kayla",
+      "leila",
+      "lydia",
+      "sonia",
+      "tessa",
+      "xenia",
+      "zaria"
+    ],
+    "l": [
+      "hazel"
+    ],
+    "i": [
+      "heidi",
+      "naomi",
+      "yasmi"
+    ],
+    "n": [
+      "megan",
+      "quinn",
+      "raven"
+    ],
+    "r": [
+      "piper"
+    ],
+    "h": [
+      "sarah",
+      "selah"
+    ]
+  },
+  "byOrigin": {
+    "german": [
+      "alice",
+      "heidi"
+    ],
+    "english": [
+      "avery",
+      "hazel",
+      "ivory",
+      "piper",
+      "raven",
+      "wendy"
+    ],
+    "igbo": [
+      "amara"
+    ],
+    "sanskrit": [
+      "anika"
+    ],
+    "arabic": [
+      "aisha",
+      "leila",
+      "zaria"
+    ],
+    "italian": [
+      "bella",
+      "gemma"
+    ],
+    "spanish": [
+      "brisa"
+    ],
+    "latin": [
+      "celia",
+      "diana",
+      "emily",
+      "grace",
+      "julia",
+      "olive"
+    ],
+    "greek": [
+      "chloe",
+      "irene",
+      "lydia",
+      "tessa",
+      "xenia"
+    ],
+    "french": [
+      "elise",
+      "paige"
+    ],
+    "gaelic": [
+      "fiona"
+    ],
+    "hebrew": [
+      "kayla",
+      "molly",
+      "naomi",
+      "sarah",
+      "selah"
+    ],
+    "welsh": [
+      "megan"
+    ],
+    "irish": [
+      "quinn",
+      "riley"
+    ],
+    "slavic": [
+      "sonia"
+    ],
+    "persian": [
+      "yasmi"
+    ]
+  },
+  "byMeaning": {
+    "noble": [
+      "alice"
+    ],
+    "ruler-of-elves": [
+      "avery"
+    ],
+    "grace": [
+      "amara"
+    ],
+    "graceful": [
+      "anika"
+    ],
+    "alive": [
+      "aisha"
+    ],
+    "beautiful": [
+      "bella"
+    ],
+    "breeze": [
+      "brisa"
+    ],
+    "heavenly": [
+      "celia"
+    ],
+    "blooming": [
+      "chloe"
+    ],
+    "divine": [
+      "diana"
+    ],
+    "god-is-my-oath": [
+      "elise"
+    ],
+    "rival": [
+      "emily"
+    ],
+    "fair": [
+      "fiona"
+    ],
+    "gem": [
+      "gemma"
+    ],
+    "favor": [
+      "grace"
+    ],
+    "hazel-tree": [
+      "hazel"
+    ],
+    "noble-kind": [
+      "heidi"
+    ],
+    "peace": [
+      "irene"
+    ],
+    "ivory": [
+      "ivory"
+    ],
+    "youthful": [
+      "julia"
+    ],
+    "crown-of-laurel": [
+      "kayla"
+    ],
+    "night": [
+      "leila"
+    ],
+    "from-lydia": [
+      "lydia"
+    ],
+    "pearl": [
+      "megan"
+    ],
+    "beloved": [
+      "molly"
+    ],
+    "pleasantness": [
+      "naomi"
+    ],
+    "olive-tree": [
+      "olive"
+    ],
+    "young-helper": [
+      "paige"
+    ],
+    "flute-player": [
+      "piper"
+    ],
+    "wise": [
+      "quinn"
+    ],
+    "dark-bird": [
+      "raven"
+    ],
+    "valiant": [
+      "riley"
+    ],
+    "princess": [
+      "sarah"
+    ],
+    "pause": [
+      "selah"
+    ],
+    "wisdom": [
+      "sonia"
+    ],
+    "harvester": [
+      "tessa"
+    ],
+    "friend": [
+      "wendy"
+    ],
+    "hospitality": [
+      "xenia"
+    ],
+    "jasmine-flower": [
+      "yasmi"
+    ],
+    "radiance": [
+      "zaria"
+    ]
+  },
+  "byPopularity": {
+    "high": [
+      "aisha",
+      "alice",
+      "amara",
+      "avery",
+      "bella",
+      "chloe",
+      "diana",
+      "emily",
+      "gemma",
+      "grace",
+      "hazel",
+      "julia",
+      "leila",
+      "lydia",
+      "molly",
+      "naomi",
+      "piper",
+      "quinn",
+      "riley",
+      "sarah"
+    ],
+    "medium": [
+      "anika",
+      "celia",
+      "elise",
+      "fiona",
+      "heidi",
+      "ivory",
+      "kayla",
+      "megan",
+      "olive",
+      "paige",
+      "raven",
+      "sonia",
+      "tessa",
+      "zaria"
+    ],
+    "low": [
+      "brisa",
+      "irene",
+      "selah",
+      "wendy",
+      "xenia",
+      "yasmi"
+    ]
+  },
+  "byVowels": {
+    "1": [
+      "molly",
+      "wendy"
+    ],
+    "2": [
+      "avery",
+      "bella",
+      "brisa",
+      "chloe",
+      "emily",
+      "gemma",
+      "grace",
+      "hazel",
+      "ivory",
+      "kayla",
+      "lydia",
+      "megan",
+      "piper",
+      "quinn",
+      "raven",
+      "riley",
+      "sarah",
+      "selah",
+      "tessa",
+      "yasmi"
+    ],
+    "3": [
+      "aisha",
+      "alice",
+      "amara",
+      "anika",
+      "celia",
+      "diana",
+      "elise",
+      "fiona",
+      "heidi",
+      "irene",
+      "julia",
+      "leila",
+      "naomi",
+      "olive",
+      "paige",
+      "sonia",
+      "xenia",
+      "zaria"
+    ]
+  },
+  "byConsonants": {
+    "2": [
+      "aisha",
+      "alice",
+      "amara",
+      "anika",
+      "celia",
+      "diana",
+      "elise",
+      "fiona",
+      "heidi",
+      "irene",
+      "julia",
+      "leila",
+      "naomi",
+      "olive",
+      "paige",
+      "sonia",
+      "xenia",
+      "zaria"
+    ],
+    "3": [
+      "avery",
+      "bella",
+      "brisa",
+      "chloe",
+      "emily",
+      "gemma",
+      "grace",
+      "hazel",
+      "ivory",
+      "kayla",
+      "lydia",
+      "megan",
+      "piper",
+      "quinn",
+      "raven",
+      "riley",
+      "sarah",
+      "selah",
+      "tessa",
+      "yasmi"
+    ],
+    "4": [
+      "molly",
+      "wendy"
+    ]
+  },
+  "alphabetical": [
+    "aisha",
+    "alice",
+    "amara",
+    "anika",
+    "avery",
+    "bella",
+    "brisa",
+    "celia",
+    "chloe",
+    "diana",
+    "elise",
+    "emily",
+    "fiona",
+    "gemma",
+    "grace",
+    "hazel",
+    "heidi",
+    "irene",
+    "ivory",
+    "julia",
+    "kayla",
+    "leila",
+    "lydia",
+    "megan",
+    "molly",
+    "naomi",
+    "olive",
+    "paige",
+    "piper",
+    "quinn",
+    "raven",
+    "riley",
+    "sarah",
+    "selah",
+    "sonia",
+    "tessa",
+    "wendy",
+    "xenia",
+    "yasmi",
+    "zaria"
+  ],
+  "random": [
+    "amara",
+    "avery",
+    "leila",
+    "tessa",
+    "elise",
+    "naomi",
+    "hazel",
+    "fiona",
+    "diana",
+    "bella",
+    "piper",
+    "anika",
+    "yasmi",
+    "sonia",
+    "gemma",
+    "olive",
+    "selah",
+    "celia",
+    "brisa",
+    "alice",
+    "riley",
+    "sarah",
+    "molly",
+    "chloe",
+    "lydia",
+    "irene",
+    "julia",
+    "kayla",
+    "emily",
+    "paige",
+    "megan",
+    "grace",
+    "xenia",
+    "ivory",
+    "quinn",
+    "aisha",
+    "wendy",
+    "zaria",
+    "heidi",
+    "raven"
+  ],
+  "recentlyAdded": [
+    "zaria",
+    "yasmi",
+    "xenia",
+    "wendy",
+    "tessa",
+    "sonia",
+    "selah",
+    "sarah",
+    "riley",
+    "raven",
+    "quinn",
+    "piper",
+    "paige",
+    "olive",
+    "naomi",
+    "molly",
+    "megan",
+    "lydia",
+    "leila",
+    "kayla",
+    "julia",
+    "ivory",
+    "irene",
+    "heidi",
+    "hazel",
+    "grace",
+    "gemma",
+    "fiona",
+    "emily",
+    "elise",
+    "diana",
+    "chloe",
+    "celia",
+    "brisa",
+    "bella",
+    "aisha",
+    "anika",
+    "amara",
+    "avery",
+    "alice"
+  ]
+}

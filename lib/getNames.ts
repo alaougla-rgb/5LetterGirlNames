@@ -1,0 +1,22 @@
+export {
+  fromMeaningSlug,
+  fromOriginSlug,
+  getAllNames,
+  getAutocompleteSuggestions,
+  getFilters,
+  getNameBySlug,
+  getNamesByConsonantCount,
+  getNamesByEnding,
+  getNamesByLength,
+  getNamesByLetter,
+  getNamesByMeaning,
+  getNamesByOrigin,
+  getNamesByVowelCount,
+  getPopularNames,
+  getProgrammaticFilterIndexes,
+  getRandomNames,
+  getRecentlyAdded,
+  getStaticRouteParams,
+  relatedNames,
+  searchNames
+} from "../src/lib/getNames";

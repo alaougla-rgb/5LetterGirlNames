@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "package-production-zip",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"cd /d .. && if exist 5LetterGirlNames-Production.zip del /f /q 5LetterGirlNames-Production.zip && tar.exe -a -c -f 5LetterGirlNames-Production.zip --exclude=My_first_project/node_modules --exclude=My_first_project/.next --exclude=My_first_project/dist --exclude=My_first_project/build --exclude=My_first_project/.turbo --exclude=My_first_project/.cache --exclude=My_first_project/coverage --exclude=My_first_project/tmp --exclude=My_first_project/temp --exclude=My_first_project/**/cache --exclude=My_first_project/**/*.log --exclude=My_first_project/**/*.tmp --exclude=My_first_project/**/*.temp My_first_project && dir 5LetterGirlNames-Production.zip"
+			],
+			"isBackground": false
+		}
+	]
+}

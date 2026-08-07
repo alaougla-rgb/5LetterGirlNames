@@ -1,0 +1,49 @@
+{
+  "name": "5lettergirlnames-com",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static SEO-first Next.js architecture for exploring 5 letter girl names.",
+  "scripts": {
+    "dev": "next dev",
+    "generate:data": "tsx scripts/generate-data.ts",
+    "generate:pages": "tsx scripts/generate-pages-manifest.ts",
+    "generate:filters": "tsx scripts/generate-filter-indexes.ts",
+    "prebuild": "npm run generate:data && npm run generate:pages && npm run generate:filters",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "audit:launch": "tsx scripts/launch/build-launch-audit.ts",
+    "audit:sitemaps": "tsx scripts/launch/validate-sitemaps.ts",
+    "audit:schemas": "node scripts/launch/validate-structured-data.mjs",
+    "audit:links": "tsx scripts/launch/validate-internal-links.ts",
+    "audit:all": "npm run audit:launch && npm run audit:sitemaps && npm run audit:schemas && npm run audit:links",
+    "verify:production": "tsx scripts/launch/run-production-verification.ts",
+    "qa:dod": "node scripts/qa/run-dod-validation.mjs",
+    "qa:final": "npm run audit:all && npm run qa:dod"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.13.1",
+    "lucide-react": "^0.469.0",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.5.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "^15.0.0",
+    "madge": "^8.0.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

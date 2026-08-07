@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-08-07T18:14:15.817Z",
+  "totalScannedFiles": 33,
+  "report": [
+    {
+      "marker": "buildOrganizationSchema",
+      "present": true
+    },
+    {
+      "marker": "buildWebSiteSchema",
+      "present": true
+    },
+    {
+      "marker": "buildCollectionSchema",
+      "present": true
+    },
+    {
+      "marker": "buildItemListSchema",
+      "present": true
+    },
+    {
+      "marker": "buildBreadcrumbSchema",
+      "present": true
+    },
+    {
+      "marker": "buildFaqSchema",
+      "present": true
+    },
+    {
+      "marker": "SearchAction",
+      "present": true
+    }
+  ],
+  "missing": []
+}
