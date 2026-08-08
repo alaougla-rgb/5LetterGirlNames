@@ -7,6 +7,7 @@ import {
   getCategoryCopy,
   getCombinationParams,
   isProgrammaticCategory,
+  letterPageHref,
   type ProgrammaticCategory,
   paginate
 } from "@/lib/programmatic-seo";
@@ -64,14 +65,14 @@ export default async function LetterCategoryPage({ params }: PageProps) {
       intro={buildLandingIntro(categoryCopy.title, `starting with ${upper}`)}
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: `Letter ${upper}`, href: `/letter/${letter}` },
+        { label: `Letter ${upper}`, href: letterPageHref(letter) },
         { label: categoryCopy.title, href: `/${category}` },
         { label: "Combination", href: `/letter/${letter}/${category}` }
       ]}
       faqs={buildFaqs({ topic: categoryCopy.title, qualifier: `starting with ${upper}` })}
       relatedLinks={[
         { label: `All ${categoryCopy.title}`, href: `/${category}` },
-        { label: `All Letter ${upper} Names`, href: `/letter/${letter}` },
+        { label: `All Letter ${upper} Names`, href: letterPageHref(letter) },
         { label: "Popular Names", href: "/popular" },
         { label: "Newest Names", href: "/recent" }
       ]}

@@ -14,6 +14,23 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 31536000,
     contentDispositionType: "inline"
   },
+  async redirects() {
+    return [
+      {
+        source: "/letter/:letter",
+        destination: "/girl-names-starting-with-:letter",
+        permanent: true
+      }
+    ];
+  },
+  async rewrites() {
+    return [
+      {
+        source: "/girl-names-starting-with-:letter",
+        destination: "/letter/:letter"
+      }
+    ];
+  },
   async headers() {
     return [
       {

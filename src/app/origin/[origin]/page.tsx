@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { JsonLd, NameList } from "@/components";
+import { JsonLd, NameList, PageHeader } from "@/components";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 import { fromOriginSlug, getNamesByOrigin, getStaticRouteParams } from "@/lib/getNames";
 import { toTitleCase } from "@/utils";
@@ -39,9 +39,19 @@ export default async function OriginPage({ params }: OriginPageProps) {
   const originLabel = toTitleCase(originQuery);
 
   return (
-    <main>
-      <h1>5 Letter Girl Names of {originLabel} Origin</h1>
-      <NameList items={items} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Origin Browse"
+        title={`5 Letter Girl Names of ${originLabel} Origin`}
+        description={`Discover 5 letter girl names with ${originLabel} origin and meaning.`}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: `${originLabel} Origin`, href: `/origin/${origin}` }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={items} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

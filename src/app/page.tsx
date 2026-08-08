@@ -9,7 +9,7 @@ import {
   buildMetadata
 } from "@/seo";
 import { getFilters, getPopularNames, getRecentlyAdded } from "@/lib/getNames";
-import { PROGRAMMATIC_CATEGORIES, getTrendingNames, slugifySegment } from "@/lib/programmatic-seo";
+import { PROGRAMMATIC_CATEGORIES, getTrendingNames, letterPageHref, slugifySegment } from "@/lib/programmatic-seo";
 
 export const revalidate = 86400;
 
@@ -114,7 +114,7 @@ export default function HomePage() {
         <ul className="link-pills">
           {filters.startsWith.map((letter) => (
             <li key={`letter-${letter}`}>
-              <Link href={`/letter/${letter.toLowerCase()}`}>{letter}</Link>
+              <Link href={letterPageHref(letter)}>{letter}</Link>
             </li>
           ))}
         </ul>

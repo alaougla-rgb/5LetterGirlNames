@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { JsonLd, NameList } from "@/components";
+import { JsonLd, NameList, PageHeader } from "@/components";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 import { fromMeaningSlug, getNamesByMeaning, getStaticRouteParams } from "@/lib/getNames";
 import { toTitleCase } from "@/utils";
@@ -39,9 +39,19 @@ export default async function MeaningPage({ params }: MeaningPageProps) {
   const meaningLabel = toTitleCase(meaningQuery);
 
   return (
-    <main>
-      <h1>5 Letter Girl Names Meaning {meaningLabel}</h1>
-      <NameList items={items} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Meaning Browse"
+        title={`5 Letter Girl Names Meaning ${meaningLabel}`}
+        description={`Explore 5 letter girl names connected to the meaning ${meaningLabel}.`}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: `Meaning ${meaningLabel}`, href: `/meaning/${meaning}` }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={items} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

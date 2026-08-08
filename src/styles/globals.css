@@ -414,6 +414,71 @@ a:hover {
   gap: 1rem;
 }
 
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(255, 249, 252, 0.86);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header-inner {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0;
+}
+
+.site-header .brand {
+  font-family: var(--font-playfair), "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--foreground);
+}
+
+.site-header .brand span {
+  color: var(--accent);
+}
+
+.site-header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.site-header nav a {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 0.42rem 0.85rem;
+  font-size: 0.9rem;
+  color: var(--secondary-foreground);
+}
+
+.site-header nav a:hover {
+  background: var(--background);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+@media (max-width: 680px) {
+  .site-header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .site-header nav ul {
+    gap: 0.3rem;
+  }
+}
+
 .site-footer ul {
   list-style: none;
   margin: 0;

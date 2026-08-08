@@ -6,6 +6,7 @@ import {
   filterNames,
   fromSlugSegment,
   getCombinationParams,
+  letterPageHref,
   paginate
 } from "@/lib/programmatic-seo";
 import { buildFaqs, buildLandingDescription, buildLandingIntro } from "@/seo/page-copy";
@@ -58,13 +59,13 @@ export default async function MeaningLetterPage({ params }: PageProps) {
       breadcrumbs={[
         { label: "Home", href: "/" },
         { label: `Meaning ${meaningLabel}`, href: `/meaning/${meaning}` },
-        { label: `Letter ${upper}`, href: `/letter/${letter}` },
+        { label: `Letter ${upper}`, href: letterPageHref(letter) },
         { label: "Combination", href: `/meaning/${meaning}/letter/${letter}` }
       ]}
       faqs={buildFaqs({ topic: "5 letter girl names", qualifier: `${meaningLabel} + ${upper}` })}
       relatedLinks={[
         { label: `All Names Meaning ${meaningLabel}`, href: `/meaning/${meaning}` },
-        { label: `All Names Starting With ${upper}`, href: `/letter/${letter}` },
+        { label: `All Names Starting With ${upper}`, href: letterPageHref(letter) },
         { label: "Popular Names", href: "/popular" },
         { label: "Random Names", href: "/random" }
       ]}

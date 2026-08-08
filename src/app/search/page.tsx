@@ -3,7 +3,7 @@ import Link from "next/link";
 import { InstantSearch, JsonLd, NameList } from "@/components";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 import { getFilters, searchNames } from "@/lib/getNames";
-import { slugifySegment } from "@/lib/programmatic-seo";
+import { letterPageHref, slugifySegment } from "@/lib/programmatic-seo";
 
 type SearchPageProps = {
   searchParams: Promise<{ q?: string }>;
@@ -49,7 +49,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           <ul className="link-pills">
             {filters.startsWith.slice(0, 26).map((letter) => (
               <li key={letter}>
-                <Link href={`/letter/${letter.toLowerCase()}`}>{letter}</Link>
+                <Link href={letterPageHref(letter)}>{letter}</Link>
               </li>
             ))}
           </ul>

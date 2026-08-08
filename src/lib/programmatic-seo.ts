@@ -224,7 +224,7 @@ export function buildRelatedLandingLinks() {
   const meanings = unique(getAllNames().map((n) => slugifySegment(n.meaning))).slice(0, 8);
 
   return {
-    letters: letters.map((letter) => ({ label: `Names Starting With ${letter.toUpperCase()}`, href: `/letter/${letter}` })),
+    letters: letters.map((letter) => ({ label: `Names Starting With ${letter.toUpperCase()}`, href: letterPageHref(letter) })),
     origins: origins.map((origin) => ({ label: `${fromSlugSegment(origin)} Names`, href: `/origin/${origin}` })),
     meanings: meanings.map((meaning) => ({ label: `Names Meaning ${fromSlugSegment(meaning)}`, href: `/meaning/${meaning}` }))
   };
@@ -241,6 +241,12 @@ export function slugifySegment(input: string): string {
 export function fromSlugSegment(input: string): string {
   return input.replace(/-/g, " ").trim().toLowerCase();
 }
+
+/** Public-facing pretty URL for the letter browse page (rewritten internally to /letter/[letter]). */
+export function letterPageHref(letter: string): string {
+  return `/girl-names-starting-with-${letter.trim().toLowerCase()}`;
+}
+
 
 function scorePopularity(popularity: GirlNameRecord["popularity"]): number {
   if (popularity === "High") {

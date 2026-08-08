@@ -1,5 +1,5 @@
 import { getAllNames, getPopularNames, getRandomNames, getRecentlyAdded } from "@/lib/getNames";
-import { getTrendingNames, slugifySegment } from "@/lib/programmatic-seo";
+import { getTrendingNames, letterPageHref, slugifySegment } from "@/lib/programmatic-seo";
 import type { GirlNameRecord } from "@/types";
 
 export function getSmartLinksForNamePage(name: GirlNameRecord) {
@@ -33,7 +33,7 @@ export function getSmartLinksForNamePage(name: GirlNameRecord) {
       { label: "Random Name Ideas", href: "/random" },
       { label: "Newest Additions", href: "/recent" },
       { label: `More ${name.origin} Names`, href: `/origin/${slugifySegment(name.origin)}` },
-      { label: `Names Starting With ${name.firstLetter}`, href: `/letter/${name.firstLetter.toLowerCase()}` },
+      { label: `Names Starting With ${name.firstLetter}`, href: letterPageHref(name.firstLetter) },
       { label: `Names Meaning ${name.meaning}`, href: `/meaning/${slugifySegment(name.meaning)}` }
     ]
   };

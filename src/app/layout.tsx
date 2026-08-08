@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Suspense } from "react";
 import { Plus_Jakarta_Sans } from "next/font/google";
-import { JsonLd, SiteFooter } from "@/components";
+import { JsonLd, SiteFooter, SiteHeader } from "@/components";
 import { ServiceWorkerRegister, ThirdPartyScripts } from "@/analytics";
 import { buildOrganizationSchema, buildWebSiteSchema } from "@/seo";
 import "@/styles/globals.css";
@@ -78,6 +78,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
       <body className={jakarta.className}>
+        <SiteHeader />
         <Suspense fallback={null}>{children}</Suspense>
         <SiteFooter />
         <JsonLd data={websiteSchema} />

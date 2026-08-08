@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { JsonLd, NameList } from "@/components";
+import { JsonLd, NameList, PageHeader } from "@/components";
 import { getFilters, getNamesByEnding } from "@/lib/getNames";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 
@@ -37,9 +37,19 @@ export default async function EndsWithPage({ params }: EndsWithPageProps) {
   const upper = letter.toUpperCase();
 
   return (
-    <main>
-      <h1>5 Letter Girl Names Ending With {upper}</h1>
-      <NameList items={items} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Ending Letter"
+        title={`5 Letter Girl Names Ending With ${upper}`}
+        description={`Explore 5 letter girl names that end with ${upper}.`}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: `Ends With ${upper}`, href: `/ends-with/${letter}` }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={items} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

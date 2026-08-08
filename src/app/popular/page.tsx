@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { JsonLd, NameList } from "@/components";
+import { JsonLd, NameList, PageHeader } from "@/components";
 import { getPopularNames } from "@/lib/getNames";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 
@@ -16,9 +16,19 @@ export default function PopularPage() {
   const names = getPopularNames(200);
 
   return (
-    <main>
-      <h1>Popular 5 Letter Girl Names</h1>
-      <NameList items={names} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Popularity"
+        title="Popular 5 Letter Girl Names"
+        description="Browse popular 5 letter girl names with meanings, origins and pronunciation."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Popular", href: "/popular" }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={names} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

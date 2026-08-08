@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { JsonLd, NameList } from "@/components";
+import { JsonLd, NameList, PageHeader } from "@/components";
 import { getRecentlyAdded } from "@/lib/getNames";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 
@@ -16,9 +16,19 @@ export default function RecentPage() {
   const names = getRecentlyAdded(40);
 
   return (
-    <main>
-      <h1>Recently Added 5 Letter Girl Names</h1>
-      <NameList items={names} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Newest"
+        title="Recently Added 5 Letter Girl Names"
+        description="See the most recently added names in the 5 letter girl names index."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Recent", href: "/recent" }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={names} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

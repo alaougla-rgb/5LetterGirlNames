@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { NameList, JsonLd } from "@/components";
+import { NameList, JsonLd, PageHeader } from "@/components";
 import { getAllNames } from "@/lib/getNames";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 
@@ -16,9 +16,19 @@ export default function NamesIndexPage() {
   const names = getAllNames();
 
   return (
-    <main>
-      <h1>All 5 Letter Girl Names</h1>
-      <NameList items={names} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Directory"
+        title="All 5 Letter Girl Names"
+        description="Browse all indexed 5 letter girl names in alphabetical order."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "All Names", href: "/name" }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={names} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

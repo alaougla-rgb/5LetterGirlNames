@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { JsonLd, NameList } from "@/components";
+import { JsonLd, NameList, PageHeader } from "@/components";
 import { getFilters, getNamesByConsonantCount } from "@/lib/getNames";
 import { buildBreadcrumbSchema, buildCollectionSchema, buildMetadata } from "@/seo";
 
@@ -35,9 +35,19 @@ export default async function ConsonantsPage({ params }: ConsonantsPageProps) {
   }
 
   return (
-    <main>
-      <h1>5 Letter Girl Names With {count} Consonants</h1>
-      <NameList items={items} />
+    <main className="page-root">
+      <PageHeader
+        eyebrow="Consonant Count"
+        title={`5 Letter Girl Names With ${count} Consonants`}
+        description={`Browse 5 letter girl names that contain ${count} consonants.`}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: `${count} Consonants`, href: `/consonants/${count}` }
+        ]}
+      />
+      <section className="surface">
+        <NameList items={items} />
+      </section>
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", item: "/" },

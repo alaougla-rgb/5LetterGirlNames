@@ -1,9 +1,10 @@
 import { siteConfig } from "@/config";
 import { getFilters } from "@/lib/getNames";
+import { letterPageHref } from "@/lib/programmatic-seo";
 
 export async function GET() {
   const urls = getFilters()
-    .startsWith.map((letter) => `<url><loc>${siteConfig.domain}/letter/${letter.toLowerCase()}</loc></url>`)
+    .startsWith.map((letter) => `<url><loc>${siteConfig.domain}${letterPageHref(letter)}</loc></url>`)
     .join("");
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

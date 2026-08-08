@@ -6,6 +6,7 @@ import {
   filterNames,
   fromSlugSegment,
   getCombinationParams,
+  letterPageHref,
   paginate
 } from "@/lib/programmatic-seo";
 import { buildFaqs, buildLandingDescription, buildLandingIntro } from "@/seo/page-copy";
@@ -57,14 +58,14 @@ export default async function LetterOriginPage({ params }: PageProps) {
       intro={buildLandingIntro("5 letter girl names", `${originLabel} origin and letter ${upper}`)}
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: `Letter ${upper}`, href: `/letter/${letter}` },
+        { label: `Letter ${upper}`, href: letterPageHref(letter) },
         { label: `${originLabel} Origin`, href: `/origin/${origin}` },
         { label: "Combination", href: `/letter/${letter}/origin/${origin}` }
       ]}
       faqs={buildFaqs({ topic: "5 letter girl names", qualifier: `${originLabel} starting with ${upper}` })}
       relatedLinks={[
         { label: `All ${originLabel} Names`, href: `/origin/${origin}` },
-        { label: `All Letter ${upper} Names`, href: `/letter/${letter}` },
+        { label: `All Letter ${upper} Names`, href: letterPageHref(letter) },
         { label: "Popular Names", href: "/popular" },
         { label: "Random Names", href: "/random" }
       ]}

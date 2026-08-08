@@ -12,7 +12,7 @@ import {
 } from "@/seo";
 import { getNameBySlug, getStaticRouteParams, relatedNames } from "@/lib/getNames";
 import { getSmartLinksForNamePage } from "@/lib/internal-links";
-import { slugifySegment } from "@/lib/programmatic-seo";
+import { letterPageHref, slugifySegment } from "@/lib/programmatic-seo";
 
 type NamePageProps = {
   params: Promise<{ slug: string }>;
@@ -168,7 +168,7 @@ export default async function NamePage({ params }: NamePageProps) {
 
       <section className="surface seo-copy">
         <p>
-          Continue exploring with <Link href={`/letter/${name.firstLetter.toLowerCase()}`}>letter {name.firstLetter}</Link>,
+          Continue exploring with <Link href={letterPageHref(name.firstLetter)}>letter {name.firstLetter}</Link>,
           <Link href={`/origin/${slugifySegment(name.origin)}`}> {name.origin} names</Link>, and
           <Link href={`/meaning/${slugifySegment(name.meaning)}`}> meaning pages</Link>.
         </p>
