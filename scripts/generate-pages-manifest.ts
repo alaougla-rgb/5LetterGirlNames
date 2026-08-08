@@ -57,7 +57,7 @@ async function main() {
   }
 
   for (const letter of Object.keys(indexes.byStartsWith)) {
-    staticRoutes.add(`/letter/${letter}`);
+    staticRoutes.add(`/girl-names-starting-with-${letter}`);
   }
 
   for (const letter of Object.keys(indexes.byEndsWith)) {

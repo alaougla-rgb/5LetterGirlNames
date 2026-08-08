@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-08-07T18:14:14.636Z",
+  "generatedAt": "2026-08-08T00:50:16.868Z",
   "missingFiles": [],
+  "includesPages": true,
   "includesNames": true,
   "includesLetters": true,
   "includesOrigins": true,
-  "includesCategories": true
+  "includesCategories": true,
+  "usesRenamedLetterUrls": true
 }
